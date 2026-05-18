@@ -44,18 +44,8 @@ Assignment---Job-Portal/
 
 Use **local MongoDB** instance with the following connection string:
 
-mongodb://localhost:27017/jobportal
+mongodb://127.0.0.1:27017/jobboard
 
-
-> Make sure MongoDB is running locally before starting the backend.
-
----
-
-## ⚙️ Backend Setup (Express + MongoDB)
-
-1. **Navigate to the backend folder**  
-   ```bash
-   cd backend
 
 
 > Make sure MongoDB is running locally before starting the backend.
@@ -69,16 +59,15 @@ mongodb://localhost:27017/jobportal
    cd backend
 
 2. **Install dependencies
+      ```bash
+   npm install
 
-npm install
-
-3. **Create a .env file inside the backend folder with these variables:
+4. **Create a .env file inside the backend folder with these variables:
 
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 
-Example for local DB:
-MONGO_URI=mongodb://localhost:27017/jobportal
+Example for local DB: MONGO_URI=mongodb://localhost:27017/jobboard
 
 4. **Start the backend server
 node server.js
@@ -89,16 +78,19 @@ The backend will run at: http://localhost:5000
 💻 Frontend Setup (Next.js)
 
 1. **Navigate to the frontend folder
-cd job-frontend
+    ```bash
+    cd job-frontend
 
 2. **Install dependencies
-npm install
+   ```bash
+   npm install
 
 3. **Create a .env.local file inside the job-frontend folder:
 NEXT_PUBLIC_API_URL=http://localhost:5000/api/jobs
 
 4. **Run the frontend development server
-npm run dev
+   ```bash
+   npm run dev
 
 The frontend will be available at: http://localhost:3000
 
@@ -116,6 +108,7 @@ DELETE	/api/jobs/:id	Delete a job
 Follow these steps in order:
 
 Step 1 – Start Backend
+   
 cd backend
 node server.js
 
