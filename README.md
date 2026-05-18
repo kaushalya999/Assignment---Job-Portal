@@ -1,101 +1,88 @@
-# 🚀 Job Portal - Full Stack CRUD Application
+🚀 Job Portal - Full Stack CRUD Application
 
 A full-stack Job Portal application built using:
 
-- 🖥 Frontend: Next.js (React)
-- ⚙️ Backend: Node.js + Express.js
-- 🗄 Database: MongoDB (Mongoose)
+Frontend: Next.js (React)
+Backend: Node.js + Express.js
+Database: MongoDB (Mongoose)
 
 This project allows users to perform full CRUD operations on job listings:
-- Create jobs
-- View all jobs
-- View job details
-- Update job status (Open / Closed)
-- Delete jobs
 
----
-
-# 📁 Project Structure
+Create jobs
+View all jobs
+View job details
+Update job status (Open / Closed)
+Delete jobs
+📁 Project Structure
 
 Assignment---Job-Portal/
-│
-├── job-frontend/ # Next.js Frontend
-├── backend/ # Express Backend
+├── job-frontend/ (Next.js Frontend)
+├── backend/ (Express Backend)
 └── README.md
 
+✨ Features
 
----
+Frontend (Next.js)
 
-# ✨ Features
+Job listing page
+Job details page
+Create new job form
+Update job status
+Delete job
+API integration
 
-## 🖥 Frontend (Next.js)
-- Job listing page
-- Job details page
-- Create new job form
-- Update job status (Open / Closed)
-- Delete job
-- API integration with backend
+Backend (Express + MongoDB)
 
-## ⚙️ Backend (Express + MongoDB)
-- REST API
-- MongoDB integration
-- CRUD operations
-- Mongoose schema validation
+REST API
+MongoDB integration
+CRUD operations
+Mongoose validation
+🗄 Database Setup
 
----
-
-# 🗄 Database Setup
-
-Local MongoDB
+Use local MongoDB:
 
 mongodb://localhost:27017/jobportal
 
----
-
-Backend Setup
-
-1. Install dependencies
-```bash
+⚙️ Backend Setup
+Install dependencies
 cd backend
 npm install
-
-2.Create .env file inside /backend
+Create .env file inside backend folder
 
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 
-3. Run backend server
+Run backend server
+
 node server.js
 
 Backend runs at:
 http://localhost:5000
 
-Frontend Setup
-
-1. Install dependencies
+💻 Frontend Setup
+Install dependencies
 cd job-frontend
 npm install
+Create .env.local file inside job-frontend
 
-2. Create .env.local file inside /job-frontend
 NEXT_PUBLIC_API_URL=http://localhost:5000/api/jobs
 
-3. Run frontend
+Run frontend
+
 npm run dev
 
 Frontend runs at:
 http://localhost:3000
 
-API Endpoints
+🔗 API Endpoints
 
-| Method | Endpoint      | Description       |
-| ------ | ------------- | ----------------- |
-| GET    | /api/jobs     | Get all jobs      |
-| GET    | /api/jobs/:id | Get single job    |
-| POST   | /api/jobs     | Create job        |
-| PATCH  | /api/jobs/:id | Update job status |
-| DELETE | /api/jobs/:id | Delete job        |
+GET /api/jobs → Get all jobs
+GET /api/jobs/:id → Get single job
+POST /api/jobs → Create job
+PATCH /api/jobs/:id → Update job status
+DELETE /api/jobs/:id → Delete job
 
-How to Run Full Project
+🚀 How to Run Full Project
 
 Step 1 — Start Backend
 cd backend
@@ -106,14 +93,16 @@ cd job-frontend
 npm install
 npm run dev
 
-Step 3 — Open in Browser
+Step 3 — Open in browser
 http://localhost:3000
 
-Important Notes
-Backend must run before frontend
-MongoDB must be running/connected
-Do NOT upload node_module
-Ensure API URL in frontend .env.local is correct
+⚠️ Important Notes
+Start backend before frontend
+MongoDB must be running
+Do NOT upload node_modules
+Do NOT upload .env files
+Check API URL in frontend .env.local
 
+👨‍💻 Author
 Kaushalya Perera
-GitHub: https://github.com/kaushalya999
+https://github.com/kaushalya999
