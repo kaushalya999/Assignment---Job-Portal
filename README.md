@@ -33,8 +33,11 @@ A full-stack job portal application built with modern web technologies, enabling
 
 ## 📁 Project Structure
 Assignment---Job-Portal/
+
 ├── job-frontend/ # Next.js frontend application
+
 ├── backend/ # Express backend application
+
 └── README.md # Project documentation
 
 
